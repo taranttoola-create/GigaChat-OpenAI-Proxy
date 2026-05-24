@@ -1,0 +1,12 @@
+[Unit]
+Description=GigaChat Proxy for OpenClaw
+After=network.target
+
+[Service]
+Type=simple
+User= Например root
+ExecStart=/usr/bin/node /var/www/html/gigachat-proxy.js
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
